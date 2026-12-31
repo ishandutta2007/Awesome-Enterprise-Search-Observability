@@ -28,23 +28,23 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
 
 
-
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global enterprise search and observability market exceeds **$35 billion** annually and is growing rapidly as organizations unify AI-powered workplace knowledge discovery with full-stack telemetry (logs, metrics, and traces). The sector is **moderately fragmented**: hyperscale observability leaders (Splunk, Datadog, Dynatrace, Elastic) command significant enterprise share, while specialized AI search platforms (Glean, Coveo, Sinequa) and OpenTelemetry-native challengers compete vigorously on cost, vector retrieval, and open-source extensibility.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -61,7 +61,7 @@ The global enterprise search and observability market exceeds **$35 billion** an
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Elasticsearch (Source Available / AGPL)](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
   Flagship distributed, RESTful search and analytics engine powering large-scale enterprise search, log observability, and vector retrieval workloads.
@@ -147,7 +147,7 @@ The global enterprise search and observability market exceeds **$35 billion** an
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -165,7 +165,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
