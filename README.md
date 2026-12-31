@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global enterprise search and observability market exceeds **$35 billion** annually and is growing rapidly as organizations unify AI-powered workplace knowledge discovery with full-stack telemetry (logs, metrics, and traces). The sector is **moderately fragmented**: hyperscale observability leaders (Splunk, Datadog, Dynatrace, Elastic) command significant enterprise share, while specialized AI search platforms (Glean, Coveo, Sinequa) and OpenTelemetry-native challengers compete vigorously on cost, vector retrieval, and open-source extensibility.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Elastic Cloud Enterprise (ECE) / Elastic Observability](https://elastic.co)**  
-
-  Unified enterprise search and observability platform built on Elasticsearch and Kibana combining full-text/vector search, log analytics, APM, and infrastructure monitoring.
-
-
-
-- **[Splunk Enterprise / Splunk Cloud Platform](https://splunk.com)**  
-
-  Industry-leading data-to-everything search and observability platform enabling real-time machine data indexing, SPL log search, IT monitoring, and security analytics.
-
-
-
-- **[Datadog](https://datadoghq.com)**  
-
-  Cloud-scale observability and security platform integrating infrastructure metrics, APM traces, log management, and real-time search across dynamic cloud environments.
-
-
-
-- **[Dynatrace](https://dynatrace.com)**  
-
-  AI-powered full-stack observability and analytics platform offering Davis causal AI, Grail data lakehouse log search, distributed tracing, and digital experience monitoring.
-
-
-
-- **[Coveo](https://coveo.com)**  
-
-  AI-powered enterprise search, relevance, and generative answering platform unifying workplace knowledge, customer support, and e-commerce discovery with search analytics.
-
-
-
-- **[Glean](https://glean.com)**  
-
-  Enterprise AI work assistant and workplace search platform indexing 100+ SaaS applications with permission-aware knowledge graphs and usage observability.
-
-
-
-- **[Sinequa](https://sinequa.com)**  
-
-  Enterprise search and neural information retrieval platform combining NLP, deep learning, and 200+ connectors for complex enterprise knowledge discovery.
-
-
-
-- **[Lucidworks (Fusion)](https://lucidworks.com)**  
-
-  Enterprise search and AI discovery platform built on Apache Solr featuring signal-driven relevance, query analytics, and workplace/commerce search pipelines.
-
-
-
-- **[New Relic](https://newrelic.com)**  
-
-  All-in-one cloud observability platform uniting logs, metrics, traces, browser/mobile telemetry, and NRQL search queries in a single telemetry data platform.
-
-
-
-- **[Sumo Logic](https://sumologic.com)**  
-
-  Cloud-native machine data analytics and log observability service providing real-time log search, operational dashboards, and cloud SIEM capabilities.
+| Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Splunk Enterprise / Splunk Cloud Platform](https://splunk.com)** | Industry-leading data-to-everything search and observability platform enabling real-time machine data indexing, SPL log search, IT monitoring, and security analytics. | `$150/GB/day` (Cloud entry) | 14-day free trial (Cloud) or 60-day trial (500 MB/day Enterprise) | $28B Cisco acquisition / ~$4.2B ARR |
+| **[Datadog](https://datadoghq.com)** | Cloud-scale observability and security platform integrating infrastructure metrics, APM traces, log management, and real-time search across dynamic cloud environments. | `$15/host/mo` (Infra Pro) | Up to 5 hosts, 1-day metric retention | ~$45B+ market cap / ~$2.7B ARR |
+| **[Dynatrace](https://dynatrace.com)** | AI-powered full-stack observability and analytics platform offering Davis causal AI, Grail data lakehouse log search, distributed tracing, and digital experience monitoring. | `$29/host/mo` (`$0.04/hr` Infra) | 15-day free trial, full platform access | ~$16B market cap / ~$1.7B ARR |
+| **[Elastic Cloud Enterprise (ECE) / Elastic Observability](https://elastic.co)** | Unified enterprise search and observability platform built on Elasticsearch and Kibana combining full-text/vector search, log analytics, APM, and infrastructure monitoring. | `$99/mo` (Standard Hosted) | 14-day free trial, full Elastic Cloud access | ~$10B+ market cap / ~$1.5B ARR |
+| **[Glean](https://glean.com)** | Enterprise AI work assistant and workplace search platform indexing 100+ SaaS applications with permission-aware knowledge graphs and usage observability. | `$45/user/mo` (est. base) | Guided enterprise POC trial | $7.2B valuation / ~$380M ARR |
+| **[New Relic](https://newrelic.com)** | All-in-one cloud observability platform uniting logs, metrics, traces, browser/mobile telemetry, and NRQL search queries in a single telemetry data platform. | `$49/user/mo` (Core) + `$0.40/GB` | 100 GB/mo data ingest, 1 full user, unlimited basic users | $6.5B acquisition / ~$900M ARR |
+| **[Sumo Logic](https://sumologic.com)** | Cloud-native machine data analytics and log observability service providing real-time log search, operational dashboards, and cloud SIEM capabilities. | `$0.15/credit` (Essentials) | Up to 3 users, 500 MB–1 GB/day, 7-day retention | $1.7B acquisition / ~$300M ARR |
+| **[Coveo](https://coveo.com)** | AI-powered enterprise search, relevance, and generative answering platform unifying workplace knowledge, customer support, and e-commerce discovery with search analytics. | `$600/mo` (Pro+ entry) | 30-day free trial (sandbox) | ~$1.1B market cap / ~$130M ARR |
+| **[Lucidworks (Fusion)](https://lucidworks.com)** | Enterprise search and AI discovery platform built on Apache Solr featuring signal-driven relevance, query analytics, and workplace/commerce search pipelines. | `$50,000/yr` (est. entry) | Guided enterprise POC trial | $370M valuation / ~$50M est. rev |
+| **[Sinequa](https://sinequa.com)** | Enterprise search and neural information retrieval platform combining NLP, deep learning, and 200+ connectors for complex enterprise knowledge discovery. | `$100,000/yr` (est. entry) | Guided enterprise POC trial | ~$40M est. rev (ChapsVision) |
 
 
 
