@@ -1,3 +1,5 @@
+![Awesome Enterprise Search and Observability Banner](assets/banner.svg)
+
 # Awesome-Enterprise-Search-Observability
 
 ## Top Enterprise Search & Observability Ecosystem
