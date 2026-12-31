@@ -63,129 +63,83 @@ The global enterprise search and observability market exceeds **$35 billion** an
 
 ## Open-Source GitHub Projects
 
-
-
-- **[OpenSearch](https://github.com)**  
-
-  Community-driven, Apache 2.0-licensed distributed search and observability suite supporting full-text search, k-NN vector retrieval, log analytics, and OpenTelemetry trace/metric ingestion.
-
-
-
-- **[OpenSearch Dashboards](https://github.com)**  
-
-  Open-source visualization and exploration UI for OpenSearch featuring Discover log search, Trace Analytics, Observability notebooks, and anomaly detection panels.
-
-
-
-- **[Elasticsearch (Source Available / AGPL)](https://github.com)**  
-
+- **[Elasticsearch (Source Available / AGPL)](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
   Flagship distributed, RESTful search and analytics engine powering large-scale enterprise search, log observability, and vector retrieval workloads.
 
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+  Leading open-source observability and data visualization platform unifying metrics, logs (Loki), traces (Tempo), and search dashboards across heterogeneous data sources.
 
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+  CNCF-graduated open-source systems monitoring and time-series database with PromQL query engine and multi-dimensional alertmanager integration.
 
-- **[OpenObserve](https://github.com)**  
+- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
+  Lightning-fast, typo-tolerant open-source search engine written in Rust supporting hybrid semantic + keyword search for applications and knowledge bases.
 
-  High-performance open-source observability and log search platform written in Rust storing logs, metrics, and traces in S3/Parquet with sub-second full-text search.
-
-
-
-- **[SigNoz](https://github.com)**  
-
-  OpenTelemetry-native open-source APM and observability platform backed by ClickHouse uniting logs, metrics, and distributed traces in a single UI.
-
-
-
-- **[Grafana Loki](https://github.com)**  
-
-  Horizontally scalable, cloud-native open-source log aggregation system inspired by Prometheus, designed for cost-effective log indexing and LogQL search.
-
-
-
-- **[Grafana Tempo](https://github.com)**  
-
-  High-scale, open-source distributed tracing backend requiring only object storage and tightly integrated with Grafana, Prometheus, and Loki.
-
-
-
-- **[VictoriaLogs](https://github.com)**  
-
-  Fast, resource-efficient open-source log database capable of high-ratio compression and rapid full-text search across terabytes of telemetry data.
-
-
-
-- **[Quickwit](https://github.com)**  
-
-  Cloud-native, stateless open-source search engine built in Rust executing sub-second full-text and trace queries directly on Amazon S3 and object storage.
-
-
-
-- **[ClickHouse](https://github.com)**  
-
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Blazing-fast open-source columnar OLAP database widely used as the high-throughput storage and search backend for modern observability and log analytics stacks.
 
-
-
-- **[Onyx (formerly Danswer)](https://github.com)**  
-
+- **[Onyx (formerly Danswer)](https://github.com/onyx-dot-app/onyx)** [![GitHub stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
   Leading open-source enterprise workplace search and AI assistant connecting across 40+ apps (Slack, Google Drive, Confluence, Jira, GitHub) with hybrid semantic + keyword retrieval.
 
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+  OpenTelemetry-native open-source APM and observability platform backed by ClickHouse uniting logs, metrics, and distributed traces in a single UI.
 
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+  Horizontally scalable, cloud-native open-source log aggregation system inspired by Prometheus, designed for cost-effective log indexing and LogQL search.
 
-- **[Apache Solr](https://github.com)**  
+- **[Typesense](https://github.com/typesense/typesense)** [![GitHub stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
+  Open-source, memory-first search engine built in C++ delivering sub-50ms instant full-text, faceted, and vector similarity search.
 
-  Enterprise-grade open-source search platform built on Apache Lucene featuring distributed SolrCloud indexing, faceted search, and dense vector retrieval.
+- **[Apache SkyWalking](https://github.com/apache/skywalking)** [![GitHub stars](https://img.shields.io/github/stars/apache/skywalking?style=social&color=white)](https://github.com/apache/skywalking/stargazers)  
+  Open-source APM, service mesh telemetry analysis, and distributed tracing platform for cloud-native and microservices environments.
 
-
-
-- **[Vespa](https://github.com)**  
-
-  High-performance open-source distributed search and vector database engine built for real-time hybrid lexical/dense ranking and billion-scale data serving.
-
-
-
-- **[Graylog (Open Core)](https://github.com)**  
-
-  Scalable open-source log management and search platform offering fast Lucene-backed queries, stream routing, alerting, and operational dashboards.
-
-
-
-- **[OpenTelemetry Collector](https://github.com)**  
-
-  CNCF vendor-neutral open-source telemetry pipeline for receiving, processing, and exporting traces, metrics, and logs to any search or observability backend.
-
-
-
-- **[Vector](https://github.com)**  
-
-  High-performance open-source observability data pipeline written in Rust for collecting, transforming, and routing logs and metrics into search and analytics stores.
-
-
-
-- **[Jaeger](https://github.com)**  
-
+- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
   CNCF-graduated open-source distributed tracing platform for monitoring, troubleshooting, and searching microservice transactions across complex architectures.
 
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+  High-performance open-source observability and log search platform written in Rust storing logs, metrics, and traces in S3/Parquet with sub-second full-text search.
 
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+  High-performance open-source observability data pipeline written in Rust for collecting, transforming, and routing logs and metrics into search and analytics stores.
 
-- **[Uptrace](https://github.com)**  
+- **[VictoriaMetrics / VictoriaLogs](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+  Fast, resource-efficient open-source time-series and log database ecosystem capable of high-ratio compression and rapid full-text search across terabytes of telemetry data.
 
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+  Community-driven, Apache 2.0-licensed distributed search and observability suite supporting full-text search, k-NN vector retrieval, log analytics, and OpenTelemetry trace/metric ingestion.
+
+- **[Quickwit](https://github.com/quickwit-oss/quickwit)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white)](https://github.com/quickwit-oss/quickwit/stargazers)  
+  Cloud-native, stateless open-source search engine built in Rust executing sub-second full-text and trace queries directly on Amazon S3 and object storage.
+
+- **[HyperDX](https://github.com/hyperdxio/hyperdx)** [![GitHub stars](https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white)](https://github.com/hyperdxio/hyperdx/stargazers)  
+  Open-source, developer-friendly observability platform built on ClickHouse and OpenTelemetry combining logs, traces, metrics, and session replay.
+
+- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+  Ultra-lightweight, high-throughput open-source log and metrics processor and forwarder for cloud-native and edge environments.
+
+- **[Graylog (Open Core)](https://github.com/Graylog2/graylog2-server)** [![GitHub stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
+  Scalable open-source log management and search platform offering fast Lucene-backed queries, stream routing, alerting, and operational dashboards.
+
+- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
+  CNCF vendor-neutral open-source telemetry pipeline for receiving, processing, and exporting traces, metrics, and logs to any search or observability backend.
+
+- **[Vespa](https://github.com/vespa-engine/vespa)** [![GitHub stars](https://img.shields.io/github/stars/vespa-engine/vespa?style=social&color=white)](https://github.com/vespa-engine/vespa/stargazers)  
+  High-performance open-source distributed search and vector database engine built for real-time hybrid lexical/dense ranking and billion-scale data serving.
+
+- **[Grafana Tempo](https://github.com/grafana/tempo)** [![GitHub stars](https://img.shields.io/github/stars/grafana/tempo?style=social&color=white)](https://github.com/grafana/tempo/stargazers)  
+  High-scale, open-source distributed tracing backend requiring only object storage and tightly integrated with Grafana, Prometheus, and Loki.
+
+- **[Uptrace](https://github.com/uptrace/uptrace)** [![GitHub stars](https://img.shields.io/github/stars/uptrace/uptrace?style=social&color=white)](https://github.com/uptrace/uptrace/stargazers)  
   Open-source OpenTelemetry APM tool powered by ClickHouse providing distributed tracing, metrics, logs, and SQL-like query filtering.
 
+- **[OpenSearch Dashboards](https://github.com/opensearch-project/OpenSearch-Dashboards)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch-Dashboards?style=social&color=white)](https://github.com/opensearch-project/OpenSearch-Dashboards/stargazers)  
+  Open-source visualization and exploration UI for OpenSearch featuring Discover log search, Trace Analytics, Observability notebooks, and anomaly detection panels.
 
+- **[Apache Solr](https://github.com/apache/solr)** [![GitHub stars](https://img.shields.io/github/stars/apache/solr?style=social&color=white)](https://github.com/apache/solr/stargazers)  
+  Enterprise-grade open-source search platform built on Apache Lucene featuring distributed SolrCloud indexing, faceted search, and dense vector retrieval.
 
-### Additional Strong Open-Source Options
-
-
-
-- **[HyperDX](https://github.com)** for an open-source, developer-friendly observability platform built on ClickHouse and OpenTelemetry combining logs, traces, metrics, and session replay.
-
-- **[Apache SkyWalking](https://github.com)** for open-source APM, service mesh telemetry analysis, and distributed tracing in cloud-native environments.
-
-- **[Fluent Bit](https://github.com)** for ultra-lightweight, high-throughput open-source log and metrics processor and forwarder.
-
-- **[Fess](https://github.com)** for open-source enterprise document and intranet search crawling built on OpenSearch/Elasticsearch.
-
-- Many community **OpenTelemetry + ClickHouse / OpenSearch Helm stacks** and **Grafana Observability dashboards**.
+- **[Fess](https://github.com/codelibs/fess)** [![GitHub stars](https://img.shields.io/github/stars/codelibs/fess?style=social&color=white)](https://github.com/codelibs/fess/stargazers)  
+  Open-source enterprise document and intranet search crawling server built on OpenSearch/Elasticsearch.
 
 
 
