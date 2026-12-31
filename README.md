@@ -1,5 +1,11 @@
 ![Awesome Enterprise Search and Observability Banner](assets/banner.svg)
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 # Awesome-Enterprise-Search-Observability
 
 ## Top Enterprise Search & Observability Ecosystem
@@ -49,7 +55,57 @@ The global enterprise search and observability market exceeds **$35 billion** an
 ## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
-| :--- | :--- | :--- | :--- | :--- |
+| :---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Search-Observability&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Search-Observability&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Enterprise-Search-Observability**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with your team and community.
+
+- ☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007) | :---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Search-Observability&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Search-Observability&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Enterprise-Search-Observability**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with your team and community.
+
+- ☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007) | :---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Search-Observability&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Search-Observability&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Enterprise-Search-Observability**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with your team and community.
+
+- ☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007) | :---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Search-Observability&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Search-Observability&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Enterprise-Search-Observability**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with your team and community.
+
+- ☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007) | :---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Search-Observability&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Search-Observability&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Enterprise-Search-Observability**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with your team and community.
+
+- ☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007) |
 | **[Splunk Enterprise / Splunk Cloud Platform](https://splunk.com)** | Industry-leading data-to-everything search and observability platform enabling real-time machine data indexing, SPL log search, IT monitoring, and security analytics. | `$150/GB/day` (Cloud entry) | 14-day free trial (Cloud) or 60-day trial (500 MB/day Enterprise) | $28B Cisco acquisition / ~$4.2B ARR |
 | **[Datadog](https://datadoghq.com)** | Cloud-scale observability and security platform integrating infrastructure metrics, APM traces, log management, and real-time search across dynamic cloud environments. | `$15/host/mo` (Infra Pro) | Up to 5 hosts, 1-day metric retention | ~$45B+ market cap / ~$2.7B ARR |
 | **[Dynatrace](https://dynatrace.com)** | AI-powered full-stack observability and analytics platform offering Davis causal AI, Grail data lakehouse log search, distributed tracing, and digital experience monitoring. | `$29/host/mo` (`$0.04/hr` Infra) | 15-day free trial, full platform access | ~$16B market cap / ~$1.7B ARR |
@@ -180,3 +236,13 @@ Star the repo if you find it useful!
 
 
 ---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Search-Observability&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Search-Observability&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Enterprise-Search-Observability**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with your team and community.
+
+- ☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
